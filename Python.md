@@ -1,1 +1,1 @@
-Welcome to my journal
+# Welcome to my journal
