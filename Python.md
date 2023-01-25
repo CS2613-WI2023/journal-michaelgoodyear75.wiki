@@ -1,1 +1,1 @@
-# Welcome to my journal
+#python code
