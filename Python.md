@@ -127,4 +127,6 @@ Python is, at the heart, an object oriented program. This isn't to say it doesn'
 Where python truly sticks out is how it's both a Strongly typed and Dynamically typed language. Strongly meaning that all variables in a program do have types which matter when preforming operations on said variable. Dynamically typed however, means that a variables type is not determined until runtime, meaning there is no declaring a variables type from the programmers standpoint unlike Java.
 
 I find this feature both a blessing and a curse for the coding experience, while the lack of declaration makes programming in Python much more efficient and much more free. It can easily lead to instances of mistaking one variables intended type. Like thinking the string version of 2 ("2") is the integer version.
+
+More info about Pythons [Object-based programming](https://www.upgrad.com/blog/is-python-an-object-oriented-language/#:~:text=Python%20is%20an%20object%2Doriented%20programming%20language%2C%20but%20it%20also,to%20prioritize%20object%2Dbased%20programming.) and it's [typing](https://www.futurelearn.com/info/courses/python-in-hpc/0/steps/65121#:~:text=Python%20is%20both%20a%20strongly,is%20determined%20only%20during%20runtime.)
 # Under-the-Hood
