@@ -16,6 +16,7 @@ Then this code
      This code is part of the line above
 This code runs last
 ```
+More on [Pythons Syntax](https://www.w3schools.com/python/python_syntax.asp)
 ### Input/Output
 The essence of the most basic Python programs has us inputting text/data from the user and then outputting something back.
 #### Print()
@@ -52,6 +53,7 @@ We can make this easier by inserting out text prompt within the brackets of our 
 name = input("Enter your name:") 
 print(name)
 ```
+More on [print()](https://www.w3schools.com/python/ref_func_print.asp and [input()](https://www.w3schools.com/python/ref_func_input.asp)
 ### If Statements
 Another key component to any code is an `if` statement which we format very simply by using a `:` after our condition and an indentation to signify everything within the if.
 ```
