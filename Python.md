@@ -53,7 +53,7 @@ We can make this easier by inserting out text prompt within the brackets of our 
 name = input("Enter your name:") 
 print(name)
 ```
-More on [print()](https://www.w3schools.com/python/ref_func_print.asp and [input()](https://www.w3schools.com/python/ref_func_input.asp)
+More on [print()](https://www.w3schools.com/python/ref_func_print.asp) and [input()](https://www.w3schools.com/python/ref_func_input.asp)
 ### If Statements
 Another key component to any code is an `if` statement which we format very simply by using a `:` after our condition and an indentation to signify everything within the if.
 ```
@@ -70,6 +70,7 @@ else:
     print("Small")
 
 ```
+More on [if statements](https://www.w3schools.com/python/python_conditions.asp)
 ### Looping
 Looping is where Python really starts to separate itself from other languages. 
 
@@ -89,6 +90,7 @@ for i in list:
 ```
 This simple syntax saves time and allows us to create far more organized nested `for` loops.
 
+More on [while loops](https://www.w3schools.com/python/python_while_loops.asp) and [for loops](https://www.w3schools.com/python/python_for_loops.asp)
 # Data Structures and Libraries
 ### Data Types
 Python contains a wide array of data types:
