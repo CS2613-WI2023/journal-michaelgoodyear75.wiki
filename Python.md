@@ -96,8 +96,31 @@ Python contains a wide array of data types:
 3. **sequence types** (`list`,`tuple`)
 4. **boolean** (`bool`)
 
-All of these are important in their own usage but wh
+All of these are important in their own and carry a wide variety of usages like in outputting, setting conditionals, using arithmetic (`+`,`-`,`*`,`/`,etc.), or storing groups of each like in a list (say a list of ints).
 
+### Data Structures 
+While lists are technically a sequence type very similar to a data structure, in python there are plenty of useful structures to help us store and access data, notably the Dictionary.
+
+#### Dictionaries
+Dictionaries (`dict()`) in python are data structures that use a unique list of keys in which each key point to exactly one value. This value can be an int, a string, a list, or even another dictionary.
+
+We can create them with set with data by using `d = {key: value}` or we can create an empty dictionary `d = dict()` and add **key-value pairs** one at a time simply by using `d[key] = value`.
+
+As mentioned previously, pairing one of these with a for loop is an extremely efficient and easy way to search through our data.
+```
+for key in d:
+    print(d[key])
+```
+### Libraries 
+Python has a plethora of Libraries developers can use to make their coding lives easier.
+
+The function of these libraries range from
+1. Math and Machine Learning frameworks like **Numpy**, **TensorFlow**, or **Keras**.
+2. Data Management like **Scikit-learn**
+3. Gaming frameworks like **Python Arcade** and **Panda3D**
+4. Testing frameworks like **PyTest**
+
+See links for [machine learning and data](https://www.edureka.co/blog/python-libraries/#z5) [gaming](https://geekflare.com/python-game-development-libraries-frameworks/) and [testing](https://realpython.com/pytest-python-testing/)
 # Supported Paradigms
 
 # Under-the-Hood
