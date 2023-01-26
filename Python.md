@@ -122,5 +122,9 @@ The function of these libraries range from
 
 See links for [machine learning and data](https://www.edureka.co/blog/python-libraries/#z5) [gaming](https://geekflare.com/python-game-development-libraries-frameworks/) and [testing](https://realpython.com/pytest-python-testing/)
 # Supported Paradigms
+Python is, at the heart, an object oriented program. This isn't to say it doesn't work as a functional language though. But seeing as it's design had object-based design as it's priority it's easy to see why it contains common features of such languages like **Inheritance** and **Polymorphism**.
 
+Where python truly sticks out is how it's both a Strongly typed and Dynamically typed language. Strongly meaning that all variables in a program do have types which matter when preforming operations on said variable. Dynamically typed however, means that a variables type is not determined until runtime, meaning there is no declaring a variables type from the programmers standpoint unlike Java.
+
+I find this feature both a blessing and a curse for the coding experience, while the lack of declaration makes programming in Python much more efficient and much more free. It can easily lead to instances of mistaking one variables intended type. Like thinking the string version of 2 ("2") is the integer version.
 # Under-the-Hood
