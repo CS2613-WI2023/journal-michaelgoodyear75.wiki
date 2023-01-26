@@ -115,6 +115,7 @@ As mentioned previously, pairing one of these with a for loop is an extremely ef
 for key in d:
     print(d[key])
 ```
+More on [dictionaries](https://www.w3schools.com/python/python_dictionaries.asp)
 ### Libraries 
 Python has a plethora of Libraries developers can use to make their coding lives easier.
 
@@ -124,7 +125,7 @@ The function of these libraries range from
 3. Gaming frameworks like **Python Arcade** and **Panda3D**
 4. Testing frameworks like **PyTest**
 
-See links for [machine learning and data](https://www.edureka.co/blog/python-libraries/#z5) [gaming](https://geekflare.com/python-game-development-libraries-frameworks/) and [testing](https://realpython.com/pytest-python-testing/)
+See links for [machine learning and data](https://www.edureka.co/blog/python-libraries/#z5), [gaming](https://geekflare.com/python-game-development-libraries-frameworks/) and [testing](https://realpython.com/pytest-python-testing/)
 # Supported Paradigms
 Python is, at the heart, an object oriented program. This isn't to say it doesn't work as a functional language though. But seeing as it's design had object-based design as it's priority it's easy to see why it contains common features of such languages like **Inheritance** and **Polymorphism**.
 
