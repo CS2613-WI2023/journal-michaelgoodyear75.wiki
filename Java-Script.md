@@ -10,11 +10,15 @@ JavaScript is one of the most popular coding languages in the world, its primary
 
 As the name would suggest, Java Scripts syntax takes much from the object oriented language **Java**. This isn't to say both are identical in writing, in fact there are a plethora or differences in how these languages are written and how they are run, but the knowledge of one will aide in the learning of the other. Some base similarities found in JS include ending lines with the semicolon (;), a heavy use of curly brackets ({}) to dictate the scope of functions and loops.
 
+
 We will look at how the syntax rules function within common JS features.
+
 
 ### Variables and Declarations
 
+
 Variables play a key part in creating a JS code, their functionality in JavaScript compared to other languages like **Java** or **Python** is similar, same goes their data types (which we'll get to later). But where JS variables are more unique is in their declaration.
+
 
 Fundamentally, there are **three** ways in which we can declare a variable in JS.
 
@@ -23,6 +27,7 @@ Fundamentally, there are **three** ways in which we can declare a variable in JS
 3. Using ```const```
 
 ```var``` was introduced along with JS itself in 1995 as the all encompassing declaration tool, however in 2015, both ```let``` and ```const``` were introduced essentially rendering ```var``` obsolete.
+
 
 We use ```const``` to define a variable we don't want to change over the course of our program. ```let``` allows us to be more flexible and change it's values, but with this mean we must be more carful. This is why in general, we should use ```const``` as much as possible.
 
@@ -38,6 +43,8 @@ You'll notice we didn't declare the **type** of the variable, this a useful feat
 
 
 ### JS Operations
+
+***
 
 As with many popular languages, in JS we have access to basic arithmetic operations we can preform on our values. The most common of these are as follows...
 
@@ -59,3 +66,5 @@ num / times;
 ```
 
 
+
+***
