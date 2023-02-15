@@ -7,7 +7,7 @@ JavaScript is one of the most popular coding languages in the world, its primary
 
 # Syntax and Semantic
 ### The Basics
-
+***
 As the name would suggest, Java Scripts syntax takes much from the object oriented language **Java**. This isn't to say both are identical in writing, in fact there are a plethora or differences in how these languages are written and how they are run, but the knowledge of one will aide in the learning of the other. Some base similarities found in JS include ending lines with the semicolon (;), a heavy use of curly brackets ({}) to dictate the scope of functions and loops.
 
 
@@ -176,3 +176,5 @@ Another very popular library that makes the front end of web development far mor
 A library that allows access to over 100 new and useful functions primarily designed for use on Objects and Arrays which can make these key components even easier to work with.
 
 To read more about all of these Frameworks and Libraries as well as many many others see [here](https://kinsta.com/blog/javascript-libraries/)
+
+# Supported Paradigms
