@@ -65,6 +65,28 @@ x + 8;
 num / times;
 ```
 
-
-
+### I/O
 ***
+
+#### Output
+Because JS is, like we mentioned, primarily a web development based language, it's main focus is less on input/output with the user via the console. However this doesn't mean there are no ways to interact with the user via I/O like we're focused on here, and with the help of the **Window Object** it's relatively simple.
+
+```console``` is an object built into the Window object that gives us a variety of tools to use in relation to the console window. The key one of which, for our uses, is the ```console.log()``` method which allows us to directly output to the user.
+
+```
+console.log("This message will be outputed to the user!"):
+```
+
+This allows very simple output of Strings and other values to the user similar to ```System.out.print``` in **Java** or ```print()``` in **Python**.
+
+#### Input
+To gather input from the user we require one extra step compared to the ```.log``` method. We again can use an extension of the **Window Object**, the ```prompt``` method. 
+
+```prompt``` is a simple tool that involves one simple require statement to create an object...
+```
+const prompt = require('prompt-sync')();
+```
+and from there we can easily output a prompt to the user while simultaneously storing their input back into an variable...
+```
+const userInput = prompt('Input something!: ');
+```
