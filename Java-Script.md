@@ -15,7 +15,7 @@ We will look at how the syntax rules function within common JS features.
 
 
 ### Variables and Declarations
-
+***
 
 Variables play a key part in creating a JS code, their functionality in JavaScript compared to other languages like **Java** or **Python** is similar, same goes their data types (which we'll get to later). But where JS variables are more unique is in their declaration.
 
@@ -116,6 +116,7 @@ All of these should be used frequently in any program but it is imperative the p
 
 # Data Structures and Libraries
 ### Data Types
+***
 For reasons we'll discuss later in the **Supported Paradigms** section, variable in JS are not directly associated with any specific type, so you'd almost be forgiven to go through an entire program and never have to worry about any kind of Data Type at all, but it is still important to be aware of the **Primitive Values** of any language. In JS, the primitive types are as followed...
 
 1. Null
@@ -127,3 +128,16 @@ For reasons we'll discuss later in the **Supported Paradigms** section, variable
 7. Symbol
 
 All of these types function about exactly as you would expect. All of which (except Null and Undefined) have their own wrapper class of the same same which allows special methods when working with them.
+
+### Data Structures
+***
+JavaScript is host to a multitude of different data structures, all of which serve to organize your data and overall make your life easier and you code more efficient. Below we'll discuss some of the key JS data structures.
+
+# Arrays
+By far in a way the most straightforward and easiest Data Structure due to fact it is practically its own variable type, Arrays are linear structures that allow us to store data of all types in a list, then allowing us to access values at any point using an **index**. We can also use the very easy ```push``` and ```pop``` methods to add and remove elements to/from the end respectively. 
+```
+const sports = ["Basketball", "Hockey", "Football", "Soccer"];
+fruits.pop();
+fruits.push(Cricket);
+```
+We typically always want to declare arrays using the ```const``` keyword.
