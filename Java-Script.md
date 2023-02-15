@@ -156,3 +156,12 @@ Linked lists are a more **dynamic** Data Structure which uses a number of **node
 Similarly, a **doubly linked list** also uses nodes storing data which point to the next node as well as pointing to the **previous** node which allows a more efficient way to traverse these lists.
 
 To see how these structures and others can be implemented see [here](https://www.simplilearn.com/common-data-structures-in-javascript-article)
+
+### Libraries and Frameworks
+***
+Like any popular coding language, JS features many Libraries and Frameworks which make ones life easier as well as allowing a programmer to create far beyond the scope of the base langauge.
+
+Some Popular Libraries and Frameworks include...
+
+1. Node.js
+tbehetwjb
