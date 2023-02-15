@@ -90,3 +90,28 @@ and from there we can easily output a prompt to the user while simultaneously st
 ```
 const userInput = prompt('Input something!: ');
 ```
+
+### Conditionals and Loops
+***
+Conveniently JS contains the same basic Conditionals and Loops and basic programmer should be familiar with. **If, If Else, While, For** all of these are done very similarly to any other basic programming language.
+```
+if(i > 5){
+   i = i + 10;
+} else {
+   i = i + 5;
+}
+```
+```
+while (a <= 10){
+   console.log("hi");
+   a++;
+}
+```
+```
+for(let i = 0: i < arr.length; i++){
+    console.log(arr[i]);
+}
+```
+All of these should be used frequently in any program but it is imperative the programmer uses proper indentation to keep their Conditionals and loops **readable**.  
+
+#Data
