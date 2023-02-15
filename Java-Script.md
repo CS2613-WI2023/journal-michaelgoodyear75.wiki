@@ -112,6 +112,18 @@ for(let i = 0: i < arr.length; i++){
     console.log(arr[i]);
 }
 ```
-All of these should be used frequently in any program but it is imperative the programmer uses proper indentation to keep their Conditionals and loops **readable**.  
+All of these should be used frequently in any program but it is imperative the programmer uses proper indentation to keep their Conditionals and Loops **readable**.  
 
-#Data
+# Data Structures and Libraries
+### Data Types
+For reasons we'll discuss later in the **Supported Paradigms** section, variable in JS are not directly associated with any specific type, so you'd almost be forgiven to go through an entire program and never have to worry about any kind of Data Type at all, but it is still important to be aware of the **Primitive Values** of any language. In JS, the primitive types are as followed...
+
+1. Null
+2. Undefined
+3. Boolean
+4. Number
+5. BigInt
+6. String
+7. Symbol
+
+All of these types function about exactly as you would expect. All of which (except Null and Undefined) have their own wrapper class of the same same which allows special methods when working with them.
