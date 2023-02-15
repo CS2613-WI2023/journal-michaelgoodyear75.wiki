@@ -159,9 +159,20 @@ To see how these structures and others can be implemented see [here](https://www
 
 ### Libraries and Frameworks
 ***
-Like any popular coding language, JS features many Libraries and Frameworks which make ones life easier as well as allowing a programmer to create far beyond the scope of the base langauge.
+Like any popular coding language, JS features many Libraries and Frameworks which make ones life easier as well as allowing a programmer to create far beyond the scope of the base language.
 
 Some Popular Libraries and Frameworks include...
 
-1. Node.js
-tbehetwjb
+#### Node.js
+Node is a cross-platform JavaScript runtime environment and library that is extremely popular for the server side of applications as well as for the programs developed in this class. Due to its implementation of asynchronous programming, it allows users to handle big data and multiple features in a far more efficient and practical way. 
+
+#### jQuery
+Perhaps **the** most popular JS library, it makes life on the html side of programming far more easy, aiding in document manipulation and traversal, animation, event handling, and Ajax.
+
+#### React.js
+Another very popular library that makes the front end of web development far more simple. Aiding in the development of countless UI. 
+
+#### Underscore.js
+A library that allows access to over 100 new and useful functions primarily designed for use on Objects and Arrays which can make these key components even easier to work with.
+
+To read more about all of these Frameworks and Libraries as well as many many others see [here](https://kinsta.com/blog/javascript-libraries/)
