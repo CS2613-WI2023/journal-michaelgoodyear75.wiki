@@ -142,6 +142,8 @@ fruits.push(Cricket);
 ```
 We typically always want to declare arrays using the ```const``` keyword.
 
+To see more on JS arrays click [here](https://www.w3schools.com/js/js_arrays.asp)
+
 #### Stacks
 A data structure that functions essentially the same as our array, employing ```.push``` and ```.pop``` in a **Last in, First Out** system, however unlike arrays, Stacks are not a type of variable so arrays are almost always more practical.
  
