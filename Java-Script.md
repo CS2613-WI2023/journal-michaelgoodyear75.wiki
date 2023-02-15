@@ -133,7 +133,7 @@ All of these types function about exactly as you would expect. All of which (exc
 ***
 JavaScript is host to a multitude of different data structures, all of which serve to organize your data and overall make your life easier and you code more efficient. Below we'll discuss some of the key JS data structures.
 
-# Arrays
+#### Arrays
 By far in a way the most straightforward and easiest Data Structure due to fact it is practically its own variable type, Arrays are linear structures that allow us to store data of all types in a list, then allowing us to access values at any point using an **index**. We can also use the very easy ```push``` and ```pop``` methods to add and remove elements to/from the end respectively. 
 ```
 const sports = ["Basketball", "Hockey", "Football", "Soccer"];
@@ -141,3 +141,9 @@ fruits.pop();
 fruits.push(Cricket);
 ```
 We typically always want to declare arrays using the ```const``` keyword.
+
+#### Stacks
+A data structure that functions essentially the same as our array, employing ```.push``` and ```.pop``` in a **Last in, First Out** system, however unlike arrays, Stacks are not a type of variable so arrays are almost always more practical.
+ 
+#### Queues 
+Similar to Stacks, these are linear structures that instead employ a **First in, First out** system (like a line at a store). Queues use  ```.enqueue``` and ```.dequeue``` commands to add and remove elements from the list. 
