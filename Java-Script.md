@@ -147,3 +147,8 @@ A data structure that functions essentially the same as our array, employing ```
  
 #### Queues 
 Similar to Stacks, these are linear structures that instead employ a **First in, First out** system (like a line at a store). Queues use  ```.enqueue``` and ```.dequeue``` commands to add and remove elements from the list. 
+
+#### Linked Lists
+Linked lists are a more **dynamic** Data Structure which uses a number of **nodes** which systematically points to the next node in the list while also storing whatever data is needed. A **head node** and **tail** node dictats where the list starts and ends. 
+
+Similarly, a **doubly linked list** also uses nodes storing data which point to the next node as well as pointing to the **previous** node which allows a more efficient way to traverse these lists.
