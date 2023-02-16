@@ -3,7 +3,10 @@ Welcome to my Journal detailing the functionality and my personal experience wit
 
 JavaScript is one of the most popular coding languages in the world, its primary function is web development, you could go has far to say if a website has any form of interactive functionality, there's a good chance JavaScript is involved. Where has other web development tools like HTML and CSS focus more on the look and feel of a website, JS controls the websites functionality and its complex uses.
 
+
 ![Java Script](https://getflywheel.com/layout/wp-content/uploads/2019/02/The_Best_Java_Script_Libraries_1800x500-1.jpg)
+
+In my own personal experience with the language, JavaScript provides some interesting tools and features that allow you to look at problems in a different way, particularly working with **Asynchronous Functions** and **Web APIs**. However I found when working with more basic object oriented class programs, it can often be a bit more tedious to get things working in JS.
 
 # Syntax and Semantic
 ### The Basics
@@ -178,3 +181,16 @@ A library that allows access to over 100 new and useful functions primarily desi
 To read more about all of these Frameworks and Libraries as well as many many others see [here](https://kinsta.com/blog/javascript-libraries/)
 
 # Supported Paradigms
+JavaScript is functionally an Object Oriented Language, but maybe not in the exact way you've seen. Unlike languages like Python or Java which are *Class-based** languages, JS is actually a **prototype-based** language. This isn't to say we can't still work in class based structures, but a key component of JS is it's use of the ```__proto__``` property. This also allows for things like **inheritance**.
+
+
+Another key feature is that JS is weakly typed (typed referring to data type not the keyboard kind). This functionality is what allows us to not declare our variable types upon creation. Instead JS recognizes these types and applies the proper rules as fit. This can make life a lot easier but also should come with some extra caution as your code always throw errors when you would expect. 
+
+
+Speaking of variables and data types, it's important to know how values are passed in JavaScript. It's actually rather easy with primitive types being passed by value, while non-primitive types (such as arrays and objects) are passed by reference.
+
+As for if JS is a Functional or Procedure based language, well, it's actually a bit of both. This quirk allows us to create programs with somewhat unique approaches compared to other Object Oriented languages.
+
+To read more about how JavaScript is used see below.
+
+[typing]()
