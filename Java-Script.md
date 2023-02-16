@@ -44,6 +44,7 @@ let y = 5;
 
 You'll notice we didn't declare the **type** of the variable, this a useful feature in JS and a key difference from Java.
 
+For more on variables and declarations see [here](https://www.w3schools.com/js/js_variables.asp)
 
 ### JS Operations
 
@@ -67,6 +68,7 @@ x + 8;
 
 num / times;
 ```
+For more on JS operations see [here](https://www.w3schools.com/js/js_arithmetic.asp)
 
 ### I/O
 ***
@@ -93,6 +95,7 @@ and from there we can easily output a prompt to the user while simultaneously st
 ```
 const userInput = prompt('Input something!: ');
 ```
+To see more on JS I/O and the Window Object see [here](https://www.w3schools.com/jsref/obj_window.asp)
 
 ### Conditionals and Loops
 ***
@@ -209,4 +212,5 @@ With that web development priority in mind, it should come as no surprise then t
 
 For memory, JS uses a system known as **garbage collection**, a process where memory is allocated when an object is created and likewise freed when they are no longer used. JavaScript also does not usually allow direct access to memory, at least not in the base version. However, with the use of certain engines like **v8** we can find ways to access memory when needed.
 
+For more on memory see [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
 
