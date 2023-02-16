@@ -120,6 +120,8 @@ for(let i = 0: i < arr.length; i++){
 ```
 All of these should be used frequently in any program but it is imperative the programmer uses proper indentation to keep their Conditionals and Loops **readable**.  
 
+Click for more on [conditionals](https://www.w3schools.com/js/js_if_else.asp) and [loops](https://www.w3schools.com/js/js_loop_for.asp)
+
 # Data Structures and Libraries
 ### Data Types
 ***
