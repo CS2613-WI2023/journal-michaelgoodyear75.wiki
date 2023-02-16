@@ -193,4 +193,12 @@ As for if JS is a Functional or Procedure based language, well, it's actually a 
 
 To read more about how JavaScript is used see below.
 
-[typing]()
+[JS OOP](https://www.freecodecamp.org/news/how-javascript-implements-oop/#:~:text=JavaScript%20is%20not%20a%20class,you%20how%20to%20use%20it.&text=The%20most%20popular%20model%20of%20OOP%20is%20class%2Dbased.)
+
+[Typing](https://www.oreilly.com/library/view/javascript-design/0735711674/0735711674_ch02lev1sec3.html#:~:text=JavaScript%20is%20considered%20a%20%E2%80%9Cweakly,with%20typing%20from%20your%20keyboard.)
+
+[Functional and Procedural Programming in JS](https://scalablepath.medium.com/functional-vs-procedural-javascript-a43fcf1727b6#:~:text=JavaScript%20gives%20you%20tools%20from,has%20tools%20from%20both%20approaches.)
+
+# Under the Hood
+
+
