@@ -201,4 +201,12 @@ To read more about how JavaScript is used see below.
 
 # Under the Hood
 
+![Java Script](https://miro.medium.com/max/565/1*0wg6qwEzsYl0uPtz1PA1rg.png)
+
+Continuing with the theme of JavaScript being hard to pin in one specific category, it operates as both a scripting and a programming language. As we discussed early JS is primarily a scripting language for building **Web based** applications, but it can be used elsewhere like we saw with **node.js**.
+
+With that web development priority in mind, it should come as no surprise then that JS does particularly well with interfacing to other web based languages like **HTML** and **CSS** which again focus more on the look and feel of the language while JS handles the behind the scenes.
+
+For memory, JS uses a system known as **garbage collection**, a process where memory is allocated when an object is created and likewise freed when they are no longer used. JavaScript also does not usually allow direct access to memory, at least not in the base version. However, with the use of certain engines like **v8** we can find ways to access memory when needed.
+
 
