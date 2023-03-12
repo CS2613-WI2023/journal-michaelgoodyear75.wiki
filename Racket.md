@@ -1,3 +1,3 @@
-#Breif Introduction
+# Brief Introduction
 
-#Syntax and Semantics
+# Syntax and Semantics
