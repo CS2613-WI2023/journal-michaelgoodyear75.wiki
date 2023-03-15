@@ -105,6 +105,15 @@ Recursion in Racket works as we would expect for any other language and we don't
 Thankfully Racket does contain a fairly familiar base set of data types that we can work with while programming.
 We never fully express if we want a specific value to say be a ```string``` but Racket does treat data types differently and provides ways for us to differentiate them. 
 
+### Numbers
+Racket provides a plethora of number types both familiar and more unique. Some types include...
+1. ```number``` -> any type of number (exact or inexact)
+2. ```integer``` -> any type of integer
+3. ```floats``` -> decimal numbers
+
+### Boolean
+Racket includes the typical Boolean options of ##true## or ##false## represented respectively by  ```#t``` and ```#f```
+
 # Supported Paradigms
 
 # Under the Hood
