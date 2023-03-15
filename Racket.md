@@ -33,6 +33,7 @@ We can call these definitions in practically the same way
 ```
 By now you've probably noticed that racket contains a almost distracting amount a **brackets**. These are a notable feature of how indexing and tracing work in Racket and it can make programming very tedious so you should always ensure you're keeping track of them.
 
+More on Definitions [here](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29)
 ### Arithmetic
 As we saw above, arithmetic is very unique looking in Racket, instead of making expressions similar to what we may see in our math classes, Racket often places the expression symbol first followed by our values. This is another change that is a little frustrating to adjust to but once we do it is simple to use.
 
@@ -46,6 +47,7 @@ These are the basics but we can of course complicate things, more complex expres
 
 There are also expressions like ```quotient``` and ```remainder``` which can do more complex operations.
 
+More on Racket Arithmetic [here](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._%2B%29%29)
 ### Conditionals
 In racket the two main conditions we use are ```if``` and ```cons```. Both of these are very useful for controlling the flow of our program.
 #### If Statement
@@ -67,6 +69,7 @@ This code compares a string and the string "hi" to determine what will be printe
 ```
 Notice again that everything is contained within our cond bracket, also we use square brackets around our conditions, this isn't necessary but is useful for clarification and readability and it personally helps to not lose tracks of what goes where.
 
+More on Racket cons [here](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29)
 ### Looping
 Looping is, in my opinion, where Racket can get really tricky. The structures for looping in Racket are often a far cry for what a mainly Java programmer like me is use to and the way you implement the loops you may be used to is usually unrecognizable. 
 
