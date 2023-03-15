@@ -146,8 +146,16 @@ Here is how we call these operations
 (car lst)
 (cdr lst)
 ```
+### Hash Tables
+Hash tables are another data structure used in Racket. Hash tables a key-value pair based structure where unique keys are associate with a value. Racket provides various specific types of hash tabes as well as ways to create them so to see more check [here](https://docs.racket-lang.org/reference/hashtables.html)  
 
- 
+We can create basic hash tables using a definition like so
+ ```rkt
+(define my-hash (hash 'a 1 'b 2 'c 3)) ; create a hash table
+(hash-ref my-hash 'a) ; retrieve a value by key
+(hash-set! my-hash 'd 4) ; add a new key-value pair
+```
+In this code we use the ```hash-ref``` and ```hash-set!``` functions to access and add values.
 
 # Supported Paradigms
 
