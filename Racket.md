@@ -45,6 +45,27 @@ These are the basics but we can of course complicate things, more complex expres
 ```(/ (+ x y) (* y x))```
 
 There are also expressions like ```quotient``` and ```remainder``` which can do more complex operations.
+
+### Conditionals
+In racket the two main conditions we use are ```if``` and ```cons```. Both of these are very useful for controlling the flow of our program.
+#### If Statement
+The ```if``` command functions essentially the same as we would expect from other languages just with different implementation. When we write our if in Racket we follow it with two statements, the first to be called if condition is met and the second for when it is not.
+```rkt
+(if (equal? string "hi")
+ (print "hello")
+ (print "...")) 
+```
+This code compares a string and the string "hi" to determine what will be printed, if the string entered is "hi" the we print "hello" and if not we print "...". Notice how both our statements are contained in the bracket besides the ```if```.
+
+#### Cond
+```cond``` works more like a **switch*** in Java. We follow the cond by multiple conditions and statements to be executed if that condition is met. We can end our cond with an ```else``` which will execute if none of our conditions above are met.
+```rkt
+(cond 
+ [(equal? string "hi") print "hello"]
+ [(equal? string "yo") print "huh?"]
+ (else print "...")) 
+```
+
 # Data Structures and Libraries
 
 # Supported Paradigms
