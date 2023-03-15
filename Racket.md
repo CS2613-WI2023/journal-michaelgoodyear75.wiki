@@ -1,7 +1,37 @@
 # Brief Introduction
+Welcome to page 3 of my journal which documents some functionality and my own opinions on the programming language Racket.
+
+![Rkt image](https://racket-lang.org/logo-and-text-1-2.png)
+
+Racket is, at its most basic, a modern functional language. A type of language which prior to this class I had exactly zero experience coding with. We will discuss whether or not Racket was a good first experience for myself as we go through the tools and mechanisms that make Racket work.  
 
 # Syntax and Semantics
+### Back to Basics
+Even if at a large scale view, the functionality of Racket can be very similar to languages such as **Java** or **Python** the methods and syntax we take to great are anything but.
 
+If, like me, your only prior coding experience involved languages like Python and Java then getting started here in Racker is going to be an uphill battle. Nearly all basic syntax that are common among other languages are flipped on their head in Racket. Everything from values, arithmetic, data types, and even the basics of constructing the program like methods/functions are all very foreign and take some getting use to. See some examples below.
+
+#### Definitions
+Definitions are the backbone Racket programs, they are the languages version of methods that can be called with various input variables.
+```rkt
+(define (hello-world)
+  (print "hello world!"))
+```
+Above we have a very basic definition, we use the ```define``` keyword and name the definition immediately after. Below is what we want the definition to do. (Notice we can use ```print``` and ```println``` in Racket, a rare common syntax to languages like Java)
+
+We can also include values to be passed with the method call...
+
+```rkt
+(define (addtwo n)
+  (+ 2 n))
+```
+
+We can call these definitions in practically the same way
+```rkt
+(hello-world)
+(addtwo 5)
+```
+By now youv'e probably noticed that racket contains a almost distracting amount a **brackets**. These are a notable feature of how indexing and tracing work in Racket and it can make programming very tedious so you should always ensure you're keeping track of them.
 # Data Structures and Libraries
 
 # Supported Paradigms
