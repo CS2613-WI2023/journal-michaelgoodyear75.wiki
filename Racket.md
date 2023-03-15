@@ -157,6 +157,21 @@ We can create basic hash tables using a definition like so
 ```
 In this code we use the ```hash-ref``` and ```hash-set!``` functions to access and add values.
 
+## Libraries 
+One of Rackets key benefits as a programming language is its extensive library system, which provides a large number of modules and packages that can be used to extend the languages' capabilities. These libraries can often be incorporated as easily as altering the ```lang``` line at the beginning of your program. Below I've listed some of these with links so you can check out each further.
+
+#### Racket GUI Library (racket/gui)
+This library provides tools for building graphical user interfaces (GUIs) in Racket. It includes support for creating windows, dialog boxes, menus, and other user interface elements. See [here](https://docs.racket-lang.org/gui/) for more.
+
+#### Racket Slideshow (slideshow)
+Slideshow is a library for creating presentation slides. We used this library in Q1 to create shapes of various sizes and colours. See [here](https://docs.racket-lang.org/slideshow/index.html) for more.
+
+#### Racket Database Connectivity (racket/db)
+Racket Database Connectivity (racket/db): This library provides tools for connecting to and interacting with databases from Racket. It includes support for popular database systems such as PostgreSQL, MySQL, and SQLite. See [here](https://docs.racket-lang.org/db/index.html) for more.
+
+#### Racket Math Library (math)
+This library provides various tools for more complex methods of arithmetic such as various functions and number types. See [here](https://docs.racket-lang.org/math/index.html) for more.
+
 # Supported Paradigms
 
 # Under the Hood
