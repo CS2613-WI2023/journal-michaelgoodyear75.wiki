@@ -69,7 +69,7 @@ This code compares a string and the string "hi" to determine what will be printe
 ```
 Notice again that everything is contained within our cond bracket, also we use square brackets around our conditions, this isn't necessary but is useful for clarification and readability and it personally helps to not lose tracks of what goes where.
 
-More on Racket cons [here](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29)
+More on Racket cond [here](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29)
 ### Looping
 Looping is, in my opinion, where Racket can get really tricky. The structures for looping in Racket are often a far cry for what a mainly Java programmer like me is use to and the way you implement the loops you may be used to is usually unrecognizable. 
 
