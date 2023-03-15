@@ -101,6 +101,9 @@ Often times we can face our issues with a may similar approach using [recursion]
 
 Recursion in Racket works as we would expect for any other language and we don't need any special syntax to execute it which is a major plus. In my experience during this class, the use of recursion is a safe haven from interacting with far more complex Racket tools so it is must use.
 # Data Structures and Libraries
+## Data Types
+Thankfully Racket does contain a fairly familiar base set of data types that we can work with while programming.
+We never fully express if we want a specific value to say be a ```string``` but Racket does treat data types differently and provides ways for us to differentiate them. 
 
 # Supported Paradigms
 
