@@ -65,7 +65,38 @@ This code compares a string and the string "hi" to determine what will be printe
  [(equal? string "yo") print "huh?"]
  (else print "...")) 
 ```
+Notice again that everything is contained within our cond bracket, also we use square brackets around our conditions, this isn't necessary but is useful for clarification and readability and it personally helps to not lose tracks of what goes where.
 
+### Looping
+Looping is, in my opinion, where Racket can get really tricky. The structures for looping in Racket are often a far cry for what a mainly Java programmer like me is use to and the way you implement the loops you may be used to is usually unrecognizable. 
+
+#### Macros
+Macros are a complicated method to create new forms in Racket that you can learn more about [here](https://docs.racket-lang.org/guide/macros.html), but for looping purposes they enable use to implement some useful forms of iteration.
+
+At the beginning of our program we can include a macro for a **while loop**...
+```rkt
+(define-syntax-rule (while condition body ...)
+  (let loop ()
+    (when condition
+      body ...
+      (loop))))
+```
+This complex looking code is essentially laying down the ground rules for what our while can do.
+We can then use this loop in our code like so...
+```rkt
+(let ([i 0])
+  (while (< i  10)
+    (displayln i)
+    (set! i (add1 i))))
+```
+With a condition we set we can loop through our while loop executing commands until our condition is no more.
+
+Macros are useful but admittedly very complex and often not worth the effort unless you know you'll need it throughout your program.
+
+#### Recursion
+Often times we can face our issues with a may similar approach using [recursion](https://www.geeksforgeeks.org/introduction-to-recursion-data-structure-and-algorithm-tutorials/). 
+
+Recursion in Racket works as we would expect for any other language and we don't need any special syntax to execute it which is a major plus. In my experience during this class, the use of recursion is a safe haven from interacting with far more complex Racket tools so it is must use.
 # Data Structures and Libraries
 
 # Supported Paradigms
