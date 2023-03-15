@@ -11,7 +11,7 @@ Even if at a large scale view, the functionality of Racket can be very similar t
 
 If, like me, your only prior coding experience involved languages like Python and Java then getting started here in Racker is going to be an uphill battle. Nearly all basic syntax that are common among other languages are flipped on their head in Racket. Everything from values, arithmetic, data types, and even the basics of constructing the program like methods/functions are all very foreign and take some getting use to. See some examples below.
 
-#### Definitions
+### Definitions
 Definitions are the backbone Racket programs, they are the languages version of methods that can be called with various input variables.
 ```rkt
 (define (hello-world)
@@ -31,7 +31,20 @@ We can call these definitions in practically the same way
 (hello-world)
 (addtwo 5)
 ```
-By now youv'e probably noticed that racket contains a almost distracting amount a **brackets**. These are a notable feature of how indexing and tracing work in Racket and it can make programming very tedious so you should always ensure you're keeping track of them.
+By now you've probably noticed that racket contains a almost distracting amount a **brackets**. These are a notable feature of how indexing and tracing work in Racket and it can make programming very tedious so you should always ensure you're keeping track of them.
+
+### Arithmetic
+As we saw above, arithmetic is very unique looking in Racket, instead of making expressions similar to what we may see in our math classes, Racket often places the expression symbol first followed by our values. This is another change that is a little frustrating to adjust to but once we do it is simple to use.
+
+1. Addition: ```(+ x y)```
+2. Subtraction: ```(- x y)```
+3. Division: ```(/ x y)```
+4. Multiplication ```(* x y)```
+
+These are the basics but we can of course complicate things, more complex expression can be done by replacing a single value with another expression formatted the same way.
+```(/ (+ x y) (* y x))```
+
+There are also expressions like ```quotient``` and ```remainder``` which can do more complex operations.
 # Data Structures and Libraries
 
 # Supported Paradigms
