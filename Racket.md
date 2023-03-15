@@ -114,6 +114,41 @@ Racket provides a plethora of number types both familiar and more unique. Some t
 ### Boolean
 Racket includes the typical Boolean options of ##true## or ##false## represented respectively by  ```#t``` and ```#f```
 
+### Strings
+Racker also includes the typical data type of strings to represent any collection of **characters** wrapped in quotes. 
+ex: ```"hi"```,
+```"hello world"```
+
+## Data Structures
+Likewise, Racket does include a series a familiar data structures with some very different implementations
+### Lists
+List are perhaps the most popular Racket data structure, at least for our purposes in this class. Lists in Racket are admittedly allot more tedious than they are in other languages like say Python but this isn't to say their not extremely useful. 
+```rkt
+(list 1 2 3 4)
+'(1 2 3 4)
+```
+We can tell we have a list with the ```'()``` notation
+
+There is a multitude of operations we can use on lists that make them so popular and helpful, like these below...
+1. ```length``` -> Tells you how many items are in the list
+2. ```list-ref n``` -> Tells you the value that is at the n position of the list
+3. ```append``` -> Takes two or more list and combines them into one
+4. ```reverse``` -> Reverses all elements of the list
+5. ```car``` -> Returns first element of a list
+6. ```cdr``` -> Returns all values of the list except the first
+
+Here is how we call these operations
+```rkt
+(length lst)
+(list-ref lst 3)
+(append lst1 lst2)
+(reverse lst)
+(car lst)
+(cdr lst)
+```
+
+ 
+
 # Supported Paradigms
 
 # Under the Hood
