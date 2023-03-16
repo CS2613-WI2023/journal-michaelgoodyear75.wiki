@@ -173,5 +173,13 @@ Racket Database Connectivity (racket/db): This library provides tools for connec
 This library provides various tools for more complex methods of arithmetic such as various functions and number types. See [here](https://docs.racket-lang.org/math/index.html) for more.
 
 # Supported Paradigms
+One key and very important feature about Racket as a language is how **flexible** it truly is. This is to say that Racket is rarely chained down by one paradigm or another and usually can function in many different ways making it very attractive.
+
+For one, Racket is a **multi-paradigm** language, meaning it supports the programming styles of functional, imperative, object oriented and more. Likewise Racket is also more ambiguous when it comes to passing variables and usually depends on the variable type. Primitive variables types such as numbers and booleans use a **pass-by-value** approach, where compound data types such as lists and vectors use a **pass-by-reference** approach.
+
+For typing Racket is yet again very open. Racket supports both static and dynamic typing, and the programmer can choose to use either approach. The language includes a type system, but it also allows for untyped expressions.
+
+Lastly, due to the previously mentioned support of OOP, Racket supports polymorphism and inheritance. It allows for single inheritance, where a class can inherit from a single parent class, but does not support multiple inheritance. Instead, Racket provides mixins, which are a way to combine behavior from multiple classes without using inheritance.
+
 
 # Under the Hood
