@@ -189,4 +189,11 @@ For memory management, racket uses automatic memory management, meaning that it 
 
 Racket also is a great language for interacting with other high-level languages. A key part of this is the **FFI** or foreign function interface which allows Racket to work with code written in languages like C or Python. It can even be used to connect to whole libraries of other languages. Racket is also easy to use for connecting to web services such as API's which is very useful for web dev.
 
-# Under the Hood
+# Final Thoughts
+To wrap things up I'd like to give my brief final take on Racket as a whole.
+
+It is very clear to tell from the info above that Racket, when used properly and to its full potential, can be one of the most useful and powerful languages out there. Its extreme flexibility and extensive libraries make the possibilities nearly endless for whatever project you may want to take on and for that it in my mind it is a great langauge.
+
+However, there still is the issue I mentioned in the beginning about the uphill battle that is learning Racket from a more Java/Python based start. Much of the syntax and general rules used in Racket seem almost intentionally complex and unnecessary. I constantly found myself thinking of easier solutions in other languages yet having to push them asides to work within Rackets frame.
+
+So overall. while I so think Racket is a very valuable language, I don't think it's the one for me, at least not right now. 
