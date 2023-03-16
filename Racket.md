@@ -181,5 +181,12 @@ For typing Racket is yet again very open. Racket supports both static and dynami
 
 Lastly, due to the previously mentioned support of OOP, Racket supports polymorphism and inheritance. It allows for single inheritance, where a class can inherit from a single parent class, but does not support multiple inheritance. Instead, Racket provides mixins, which are a way to combine behavior from multiple classes without using inheritance.
 
+All this flexibility does make Racket very attractive from a programming viewpoint but admittedly these benifits are not really seen in small scale uses with the language and don't immediately seem to provide any advantages over other languages.
+# Under the Hood
+As for the nitty gritty mechanics of Racket, it seems to for the most part fit the standards of most notable high-level languages we've used. Sticking to the theme of being flexible yet again, Racket can be used for both **Scripting** and **Programming** and even supports other structures like machine code. 
+
+For memory management, racket uses automatic memory management, meaning that it handles the allocation and deallocation of memory for the programmer. It uses a garbage collector to free memory that is no longer needed (similar to what we saw in JS). Racket does allow for some functions for access to memory but they are rarely used by most programmers.
+
+Racket also is a great language for interacting with other high-level languages. A key part of this is the **FFI** or foreign function interface which allows Racket to work with code written in languages like C or Python. It can even be used to connect to whole libraries of other languages. Racket is also easy to use for connecting to web services such as API's which is very useful for web dev.
 
 # Under the Hood
