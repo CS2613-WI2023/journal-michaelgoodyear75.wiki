@@ -96,6 +96,33 @@ plot(x,y,"-b");
 ```
 You'll notice here we utilise the ```hold on``` keyword which allows multiple plots on the same figure.
 
+### Conditionals and Loops
+Sticking with the premise of Matlab being a rather simple and straightforward language we see that popular and basic conditionals like the **if statement** and loops like the **for loop** are extremely accessible for any programer. 
+
+#### if statement
+The only key difference we see with Matlab's conditionals and loops is their use of an ```end``` keyword to cap of the function. Without it the loop will have trouble running so keep it in mind.
+
+```matlab
+if X == Y || X == Z
+    fprintf("X is equal to either Y or Z")
+elseif Y == Z
+    fprintf("Y and Z are the same")
+else
+   fprintf("None are the same")
+end
+```
+
+That easy. You'll notice we used operations like ```==``` and ```||``` in if as well as ```elseif``` and ```else``` all these work in the exact way we'd expect them to and together they make conditionals in Matlab a breeze.
+
+#### for loop
+Likewise for loops operate about how we would expect but with the key addition of the ```end``` keyword.
+```matlab
+for i = 1:5
+   disp(i)
+end
+```
+
+Here we set the bounds of our i value from 1-5 and finish off with an end, we can add extra params in our equals section like a number to change the increment from 1.
 
 
 
