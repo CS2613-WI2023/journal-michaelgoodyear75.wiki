@@ -189,7 +189,11 @@ Being a math, science and engineering focused programming language, it's unsurpr
 Overall, all these toolboxes and plenty more are undeniably useful for a wide array of projects, providing useful methods and shortcuts that would otherwise be a pain to code out/
   
 # Supported Paradigms
+When it comes to supporting object-oriented, functional, logical and/or procedural programming Matlab actually supports all three to some extent. While it is primarily a procedural programming language, it also supports object-oriented programming through its **class** system in which we also see some of the concepts of inheritance and polymorphism. Matlab also includes support for functional programming through its use of **anonymous** functions and the ability to pass functions as arguments to other functions. Additionally, Matlab has built-in support for logical programming through its use of logical operators and functions.
 
+It is primarily an imperative language however it does support some delacritive concepts. And like we've shown above Matlab is a dynamically typed language, meaning that the type of a variable is determined at runtime rather than at compile-time.
+
+And finally, in Matlab variables are passed by value, meaning that when a function is called, a copy of the variable is passed to the function rather than a reference to the original variable. However, Matlab also provides the ability to pass handles to objects by reference.
 # Under the Hood
 
 # Final Thoughts
