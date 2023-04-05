@@ -197,7 +197,9 @@ And finally, in Matlab variables are passed by value, meaning that when a functi
 
 This flexibility and makes Matlab very nice to program in, the idea of a weaker OOD does seem like a bit of a flaw initially but considering the primary use of the language the class system is more than satisfactory.
 # Under the Hood
-Likewise to it's paradigms, Matlab is often a pretty flexible language. It can be used for both scripting and programming like many high level languages we've looked at, likewise it a uses garbage collector to manage memory, a systeme many languages use where memory is automatically allocated and deallocated as needed. Matlab is an interpreted language, which means that the code is executed by an interpreter rather than being compiled into an executable. It also has various tools and systems in place that allow it to interact with other languages like **C, C++, Python, and Java.**
+Likewise to it's paradigms, Matlab is often a pretty flexible language. It can be used for both scripting and programming like many high level languages we've looked at, likewise it a uses garbage collector to manage memory, a systeme many languages use where memory is automatically allocated and deallocated as needed. Matlab is an interpreted language, which means that the code is executed by an interpreter rather than being compiled into an executable.
+
+It also has various tools and systems in place that allow it to interact with other languages like **C, C++, Python, and Java.**This means matlab could be used as a more secondary tool in programs that are primarily written in a more fully functioning language. 
 
 # Final Thoughts
 As explained and shown above, Matlab is really a language any programmer could get behind. Its simplicity and readability make it very easy to write programs and its connection to math concepts had me creating programs that seemed to be complex with ease due to the helpful built in functions and toolboxes.
