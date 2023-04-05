@@ -45,10 +45,38 @@ See? Very simple. The only thing to really not about declarations of variables i
 
 Overall, whenever you're declaring a variable or new value you'll need a semicolon. 
 
-### I/O
+### Input
 While not exactly the most practical program with direct I/O with the user as it's meant for more of "the user is the programmer" type arrangement we definitely can use some Matlab features for **file input**
 
 One method we can use is the ```readmatrix``` function
+
+```matlab
+data = readmatrix("CurveData2.csv");
+```
+This directly loads all the data in the .csv file into a 2D array where we can easily access any of it's values.
+
+Separately if you have more pesky file types like .data we can read it in using ```fopen```...
+
+```matlab
+reader = fopen("iris.data", "r");
+formatSpec = '%f%f%f%f%s%[^\n\r]';
+delimiter = ",";
+data = textscan(reader, formatSpec, 'Delimiter',delimiter);
+fclose(reader);
+```
+
+Certainly more complex, this method opens the file, specifies the format of the data in each row, specifies a delimiter and then copies the data in a cell.
+
+### Output
+Output in Matlab comes in many shapes and forms which can be very different.
+
+We of course have our more basic print out statements like ```fprintf``` and ```disp``` which are shown below...
+
+```matlab
+fprintf('I can print a string!')
+disp("I can also print a combination of text and values like this" + X)
+```
+
 
 
 
