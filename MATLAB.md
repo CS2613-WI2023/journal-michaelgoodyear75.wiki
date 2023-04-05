@@ -162,8 +162,18 @@ arr2 = [];
 for i = 1:5
    arr2 = [arr2 i];
 end
+
+disp(arr2(3))
 ```
- 
+We declare the array much like we would any other type of variable and we can add with a simple one line statement. For accessing elements it's important to note that in Matlab, array indexing begins at 1 not 0 like most languages so be carefull.
+
+### Cell Arrays
+A kind of "mutation" off a normal array, cell arrays can hold different types of data, such as numeric and character data, in different cells of the same array. Cell arrays are useful for storing and manipulating heterogeneous data.
+
+```matlab
+cellArray = {1, 'hello', [2 3 4]; true, pi, 'world'};
+``` 
+Notice here the use of curly brackets to differentiate the two.
 
 # Supported Paradigms
 
