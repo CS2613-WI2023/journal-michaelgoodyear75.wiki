@@ -125,11 +125,45 @@ end
 Here we set the bounds of our i value from 1-5 and finish off with an end, we can add extra params in our equals section like a number to change the increment from 1.
 
 
-
-
-
 # Data Structures and Libraries
 ## Data Types
+When it comes to data types Matlab yet again blesses us with a familiar and simple core set of types, pairing this with the fact we don't need to declare a variables data type upon creation means for us we more so don't have to worry that much about them.
+
+### Numbers
+Matlab provides a plethora of number types both familiar and more unique. Some types include...
+1. Integers -> non-decimal numbers
+2. Doubles and Floating Points -> used interchangeably in matlab for all decimal values, also the default number type   
+
+### Boolean
+Matlab includes the typical Boolean options of ##true## or ##false## represented respectively by  ```true``` and ```false```
+
+### Strings
+Racker also includes the typical data type of strings to represent any collection of **characters** wrapped in quotes. 
+ex: ```"hi"```,
+```'hello world'```
+Notice how we can use wither the single or double quotation marks, there's no real difference so it comes down to preference for which is used.  
+
+## Data Structures
+Matlab's key data structures are a lot less complicated then languages such as **JS** or **Python** which is both a blessing and a curse.
+
+### Arrays
+Arrays are essentially the key data structure of Matlab, the can be declared without a set size, all elements inside are easily accessible and the can fit directly into various built in functions like the graphing above without the use of a manual loop though.
+
+Arrays can come in two separate forms
+1. Vectors (1-dimensional arrays)
+2. Matrices (2-dimensional arrays), and higher-dimensional arrays
+
+Below we see how we can work with these arrays both declaring then and adding elements.
+
+```matlab
+arr1 = [0,1,3,4];
+arr2 = [];
+
+for i = 1:5
+   arr2 = [arr2 i];
+end
+```
+ 
 
 # Supported Paradigms
 
