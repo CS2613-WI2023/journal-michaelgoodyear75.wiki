@@ -76,6 +76,25 @@ We of course have our more basic print out statements like ```fprintf``` and ```
 fprintf('I can print a string!')
 disp("I can also print a combination of text and values like this" + X)
 ```
+However it may often be more suiting to display info from our Matlab program in the form of **Graphs** which we can form in many different ways. Using the ```figure``` method we can display graphs and charts in their own windows separate of the base program.
+
+Here is an example of a **Pie Chart** with a simple set of features like labels, the values and their percentages, a title and a legend.
+```matlab
+labels = {'Over', 'Under', 'Inbetween'};
+figure;
+pie(values, percentages);
+title("Basic Pie Chart");
+legend('Over', 'Under', 'Inbetween');
+```
+
+We can also create a line graph say between arrays of X and Y values...
+```matlab
+figure;
+plot(x,y,"o");
+hold on;
+plot(x,y,"-b");
+```
+You'll notice here we utilise the ```hold on``` keyword which allows multiple plots on the same figure.
 
 
 
