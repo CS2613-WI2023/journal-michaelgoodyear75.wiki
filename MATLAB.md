@@ -9,6 +9,51 @@ Matlab is programming and development platform used in the realm of STEM to work
 If you had only spent a little time working with Matlab you probably wouldn't be surprised it's a language more geared to towards engineers and scientists rather then full-time programmers.
 
 The core fundamentals we'll get to below could best be described as "keep it simple stupid". That is to say that most basic syntax and rules we follow in matlab are easy to understand and are extremely readable so even people with minimum coding experience can grasp the basic gist of how to program is running. Something that definitely gets points in my book.
+### UI
+Like mentioned above, Matlab is a language but it's also the entire programing system. This system comes with it's own UI that offers some nice benifits for our use.
+
+![ml UI](https://i.ytimg.com/vi/VxzkARwcVVE/maxresdefault.jpg)
+
+Not exactly the most up to date UI we've ever seen but one very nice feature is the workspace window, with this we can see a list of all our variables and other values in our programm with makes debugging and following our code much easier and something I personally loved working with.
+
+### Arithmetic
+Being a math focused language it seems fitting to examine some basic operations we may use in Matlab.
+
+1. Addition: ```(x + y)```
+2. Subtraction: ```(x - y)```
+3. Division: ```(x / y)```
+4. Multiplication: ```(x * y)```
+5. Square Root: ```(sqrt (x))```
+6. Exponential: ```x ^ y```
+7. Modulo: ```(x mod y)```
+8. Absolutes: ```(abs(x))```
+
+Has we can see all these operations are pretty clear cut and formatted how we would expect, this provides effortless coding of larger mathematical expressions like this one...
+
+```matlab
+sqrt((B(1,1) - C(1,1))^2 +(B(1,2) - C(1,2))^2)
+```
+
+### Variable Declarations
+We won't get too deep into variable types and other data structures but learning variable declaration and how it work in Matlab is certainly important.
+
+Here is a simple example of variable declaration...
+```matlab
+a = i * 5;
+```
+See? Very simple. The only thing to really not about declarations of variables is the semicolon ```;```. Semicolons are often used at the end of lines in Matlab unlike languages like **Python** but not every line in all programs must follow that same format like in **Java**.
+
+Overall, whenever you're declaring a variable or new value you'll need a semicolon. 
+
+### I/O
+While not exactly the most practical program with direct I/O with the user as it's meant for more of "the user is the programmer" type arrangement we definitely can use some Matlab features for **file input**
+
+One method we can use is the ```readmatrix``` function
+
+
+
+
+
 # Data Structures and Libraries
 ## Data Types
 
