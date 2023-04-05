@@ -175,6 +175,19 @@ cellArray = {1, 'hello', [2 3 4]; true, pi, 'world'};
 ``` 
 Notice here the use of curly brackets to differentiate the two.
 
+## Libraries
+Being a math, science and engineering focused programming language, it's unsurprising how many of Matlab's popular and useful libraries, often denoted as **toolboxes** are STEM related. Here are a few tool boxes with plenty of useful methods.
+
+1. Curve Fitter Toolbox: A useful tool we used in Q2, the curve fitter toolbox allows you to create a poly line of "best fit" when given a set of points which can make predicting patterns in data far easier, we can use ```figure``` like with our normal line graphs to likewise show our best fitted curves in their own window
+
+2.  Statistics and Machine Learning Toolbox: This toolbox provides functions for statistical analysis and machine learning, such as regression, classification, clustering, and dimensionality reduction.
+
+3. Optimization Toolbox: This toolbox provides functions for optimization, such as linear and nonlinear programming, constrained and unconstrained optimization, and least-squares fitting.
+
+4. Image Processing Toolbox: This toolbox provides functions for processing and analyzing digital images, such as image enhancement, segmentation, and feature extraction.
+
+Overall, all these toolboxes and plenty more are undeniably useful for a wide array of projects, providing useful methods and shortcuts that would otherwise be a pain to code out/
+  
 # Supported Paradigms
 
 # Under the Hood
