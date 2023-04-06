@@ -34,6 +34,8 @@ Has we can see all these operations are pretty clear cut and formatted how we wo
 sqrt((B(1,1) - C(1,1))^2 +(B(1,2) - C(1,2))^2)
 ```
 
+More on Matlab Arithmetic [here](https://www.mathworks.com/help/matlab/arithmetic.html)
+
 ### Variable Declarations
 We won't get too deep into variable types and other data structures but learning variable declaration and how it work in Matlab is certainly important.
 
@@ -45,6 +47,8 @@ See? Very simple. The only thing to really not about declarations of variables i
 
 Overall, whenever you're declaring a variable or new value you'll need a semicolon. 
 
+More on variable creation [here](https://www.mathworks.com/help/matlab/matlab_env/create-and-edit-variables.html)
+
 ### Input
 While not exactly the most practical program with direct I/O with the user as it's meant for more of "the user is the programmer" type arrangement we definitely can use some Matlab features for **file input**
 
@@ -54,6 +58,7 @@ One method we can use is the ```readmatrix``` function
 data = readmatrix("CurveData2.csv");
 ```
 This directly loads all the data in the .csv file into a 2D array where we can easily access any of it's values.
+More on readmatrix [here](https://www.mathworks.com/help/matlab/ref/readmatrix.html)
 
 Separately if you have more pesky file types like .data we can read it in using ```fopen```...
 
@@ -86,6 +91,7 @@ pie(values, percentages);
 title("Basic Pie Chart");
 legend('Over', 'Under', 'Inbetween');
 ```
+More on Pie Chart creation [here](https://www.mathworks.com/help/matlab/ref/pie.html)
 
 We can also create a line graph say between arrays of X and Y values...
 ```matlab
@@ -96,6 +102,7 @@ plot(x,y,"-b");
 ```
 You'll notice here we utilise the ```hold on``` keyword which allows multiple plots on the same figure.
 
+More on graph creation [here](https://www.mathworks.com/help/matlab/creating_plots/using-high-level-plotting-functions.html)
 ### Conditionals and Loops
 Sticking with the premise of Matlab being a rather simple and straightforward language we see that popular and basic conditionals like the **if statement** and loops like the **for loop** are extremely accessible for any programer. 
 
