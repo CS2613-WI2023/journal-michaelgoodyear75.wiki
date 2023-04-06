@@ -121,6 +121,7 @@ end
 
 That easy. You'll notice we used operations like ```==``` and ```||``` in if as well as ```elseif``` and ```else``` all these work in the exact way we'd expect them to and together they make conditionals in Matlab a breeze.
 
+More on the if statement [here](https://www.mathworks.com/help/matlab/ref/if.html)
 #### for loop
 Likewise for loops operate about how we would expect but with the key addition of the ```end``` keyword.
 ```matlab
@@ -131,7 +132,7 @@ end
 
 Here we set the bounds of our i value from 1-5 and finish off with an end, we can add extra params in our equals section like a number to change the increment from 1.
 
-
+More on the for loop [here](https://www.mathworks.com/help/matlab/ref/for.html)
 # Data Structures and Libraries
 ## Data Types
 When it comes to data types Matlab yet again blesses us with a familiar and simple core set of types, pairing this with the fact we don't need to declare a variables data type upon creation means for us we more so don't have to worry that much about them.
@@ -174,6 +175,7 @@ disp(arr2(3))
 ```
 We declare the array much like we would any other type of variable and we can add with a simple one line statement. For accessing elements it's important to note that in Matlab, array indexing begins at 1 not 0 like most languages so be carefull.
 
+More on Matlab's arrays [here](https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html)
 ### Cell Arrays
 A kind of "mutation" off a normal array, cell arrays can hold different types of data, such as numeric and character data, in different cells of the same array. Cell arrays are useful for storing and manipulating heterogeneous data.
 
